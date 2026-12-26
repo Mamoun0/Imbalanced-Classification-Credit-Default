@@ -124,7 +124,7 @@ The results highlight the importance of selecting evaluation metrics according t
 ## Repository Structure
 
 ```text
-Imbalanced-Classification/
+Imbalanced-Classification-Credit-Default/
 │
 ├── credit_card_default_eda.ipynb
 ├── default_of_credit.csv
